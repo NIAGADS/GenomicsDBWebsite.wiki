@@ -21,10 +21,18 @@ JPDA_OPTS="-agentlib:jdwp=transport=dt_socket,address=<tomcat port>,server=y,sus
 3. Start the tomcat application in debug mode
 
 ```bash
-sudo -u tomcat /opt/tomcat/85/bin/catalina.sh jpda start
+sudo -u tomcat $CATALINA_HOME/bin/catalina.sh jpda start
 ``` 
-
 > NOTE: The `sudo -u tomcat` may be optional depending on how your system is configured
 
+> FYI: if you start with `jdpa run` instead of `jdpa start` tomcat will log in the current terminal window
+
 4. In VSCode, select `Debug > Start Debugging` from the menu
+
+5. To stop the tomcat application (after starting w/the `catalina.sh` use the following command:
+
+```bash
+sudo -u tomcat $CATALINA_HOME/bin/catalina.sh stop
+``` 
+
 
