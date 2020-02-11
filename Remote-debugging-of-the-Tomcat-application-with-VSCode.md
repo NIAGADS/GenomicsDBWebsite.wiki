@@ -18,7 +18,7 @@ JPDA_OPTS="-agentlib:jdwp=transport=dt_socket,address=<tomcat port>,server=y,sus
     }
 ```
 
-> NOTE: `<tomcat port>` is the port you specified in your JPDA_OPTS
+> NOTE: `<tomcat port>` is the port you specified in your `JPDA_OPTS`
 
 3. Start the tomcat application in debug mode
 
