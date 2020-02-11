@@ -5,6 +5,8 @@ JPDA_OPTS="-agentlib:jdwp=transport=dt_socket,address=<tomcat port>,server=y,sus
 ```
 > NOTE: `<tomcat port>` is the port on which your tomcat is running (default: 8080)
 
+
+
 2. In VSCode select `Debug > Add Configuration` from the menu; copy and paste the following in to the `launch.json` file that gets opened:
 
 ```json
@@ -20,6 +22,8 @@ JPDA_OPTS="-agentlib:jdwp=transport=dt_socket,address=<tomcat port>,server=y,sus
 
 > NOTE: `<tomcat port>` is the port you specified in your `JPDA_OPTS`
 
+
+
 3. Start the tomcat application in debug mode
 
 ```bash
@@ -29,7 +33,11 @@ sudo -u tomcat $CATALINA_HOME/bin/catalina.sh jpda start
 
 > FYI: if you start with `jdpa run` instead of `jdpa start` tomcat will log in the current terminal window
 
+
+
 4. In VSCode, select `Debug > Start Debugging` from the menu
+
+
 
 5. To stop the tomcat application (after starting w/the `catalina.sh` use the following command:
 
