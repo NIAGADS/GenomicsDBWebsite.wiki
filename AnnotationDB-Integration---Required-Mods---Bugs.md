@@ -24,7 +24,7 @@
 
 ### Website Bugs?! / Needed Fixes
 
-* non `record` (as defined in `individuals.txt`) attributes assumed to be tables and throw an error precluding page load
+* `record` visible (as defined in `individuals.txt`) attributes are assumed to be tables and throw an error precluding page load
   * e.g., `cadd_phred_score` -- currently set to `record-internal` in `individuals.txt` to allow page load; will need to alter that to `record` to debug
 
 * `Record Tables`
