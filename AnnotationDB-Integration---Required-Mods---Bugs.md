@@ -53,13 +53,15 @@
 
    * problem may be related to `motif_score_change`; uncertain
 
+***
+
 ### DB Bugs / Need Fixes
 
 * `Tuning Indexes`
- * to speed up LocusZoom GWASService: Results.VariantGWAS on protocol_app_node_id, 'chr' || split_part(variant_record_primary_key, ':',1)::text, and possibly position
+  * to speed up LocusZoom GWASService: Results.VariantGWAS on protocol_app_node_id, 'chr' || split_part(variant_record_primary_key, ':',1)::text, and possibly position
 
 * `NIAGADS.Variant`
- * sequence alleles for deletions may be wrong b/c length check was based
+  * sequence alleles for deletions may be wrong b/c length check was based
 on alt instead of norm alt. corrected in `VariantAnnotator` PERL lib and in real-time generated alleles from AnnotatedVDB, need
 to patch db (both sequence and display alleles)
     * can possible use `display_allele_attributes('GTTT','TT', 'GT', 'T',196994570)` SQL function to facilitate patching
@@ -69,9 +71,9 @@ to patch db (both sequence and display alleles)
 
 * `AnnotatedVDB`
   * `ea`/`aa` in allele frequencies are not from 1000genomes but from `NHLBI-Exome Sequencing Project (ESP)`
-    * patch AnnotationDB by iterating over and fixing allele_frequencies field
-    * correct loading scripts
-    * will need to update website queries, which currently correct the error in real-time
+     * patch AnnotationDB by iterating over and fixing allele_frequencies field
+     * correct loading scripts
+     * will need to update website queries, which currently correct the error in real-time
 
   * update loading scripts to do lookups of internal Ensembl motif ids (motif regulatory consequences) during load so do not have to require storage of huge motif database (current solution)
 
