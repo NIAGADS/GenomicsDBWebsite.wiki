@@ -9,7 +9,7 @@
   * in particular for variants: `transcript_consequence_summary` attribute needs to be removed but has references in other components (`VariantTranscriptConsequencesSummary`) that are no longer necessary
 
 * `RecordUI.tsx`
-   * commented out check on `is_annotated` to produce different record heading depending
+   * commented out check on `is_annotated` to produce different record heading
    * this check is no longer necessary
 
 * `RecordMainCategorySection.tsx`
