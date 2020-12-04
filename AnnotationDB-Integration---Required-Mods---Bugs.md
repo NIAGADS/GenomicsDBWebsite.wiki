@@ -52,7 +52,11 @@
 >     `in TrGroupComponent (created by ReactTable)`
 >     `in div (created by Tbody)
 
-   * problem may be related to `motif_score_change`; uncertain
+     * problem may be related to `motif_score_change`; uncertain
+
+* `Transcript Consequences` table on Variant Page
+  * Coding? check is not showing (this is probably an issue in the query)
+  * results are supposed to be ordered by rank ASC; check qeury
 
 ***
 
