@@ -37,7 +37,8 @@
     * possibly make x-axis range dynamic (e.g., set minimum to: min obs -log10 pvalue in the table - 0.5)
   *  "No variants meet the default p-value cutoff for genome-wide significance..." does not display when table is `defaultOpen` (see `2:234560131:G:A_rs188392327`) until the section is closed and then reopened
      * also this variant is a good example for the "difficult/impossible to move drag bar to include minimum value" bug reported above
-  * inline bar-charts (e.g., allele frequencies) -- switch the colors, making the lighter one the values -- **DONE**
+  * "No variants meet the default p-value cutoff for genome-wide significance..." when you filter on text phrase that is not matched; not sure if that is the behavior we want; should discuss
+  * inline bar-charts (e.g., allele frequencies) -- switch the colors, making the lighter one the values -- (fixed in initial branch integration)
 
 * `Motif Consequences` table rendering error
   * see: `app/record/variant/1:68742147:A:G_rs542665189#motif_consequences`
