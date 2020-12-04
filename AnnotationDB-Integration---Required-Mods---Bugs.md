@@ -28,7 +28,7 @@
   * e.g., `cadd_phred_score` -- currently set to `record-internal` in `individuals.txt` to allow page load; will need to alter that to `record` to debug
 
 * `Record Tables`
-  * paging? record tallies not showing if result is not paged (or sign of another bug?) (**fixed **in a04797a)
+  * paging? record tallies not showing if result is not paged (or sign of another bug?) (**fixed** in a04797a)
   * p-value filters
     * drag performance poor / "sticky"
     * difficult/impossible to move drag bar to include minimum value (allow select outside of minimum?)
@@ -38,7 +38,7 @@
   *  "No variants meet the default p-value cutoff for genome-wide significance..." does not display when table is `defaultOpen` (see `2:234560131:G:A_rs188392327`) until the section is closed and then reopened
      * also this variant is a good example for the "difficult/impossible to move drag bar to include minimum value" bug reported above
   * "No variants meet the default p-value cutoff for genome-wide significance..." when you filter on text phrase that is not matched; not sure if that is the behavior we want; should discuss
-  * inline bar-charts (e.g., allele frequencies) -- switch the colors, making the lighter one the values -- (**fixed **in initial branch integration)
+  * inline bar-charts (e.g., allele frequencies) -- switch the colors, making the lighter one the values -- (**fixed** in initial branch integration)
 
 * `Motif Consequences` table rendering error
   * see: `app/record/variant/1:68742147:A:G_rs542665189#motif_consequences`
