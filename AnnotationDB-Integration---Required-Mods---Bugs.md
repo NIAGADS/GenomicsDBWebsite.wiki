@@ -28,7 +28,7 @@
   * e.g., `cadd_phred_score` -- currently set to `record-internal` in `individuals.txt` to allow page load; will need to alter that to `record` to debug
 
 * `Record Tables`
-  * paging? record tallies not showing if result is not paged (or sign of another bug?)
+  * paging? record tallies not showing if result is not paged (or sign of another bug?) (fixed in a04797a)
   * p-value filters
     * drag performance poor / "sticky"
     * difficult/impossible to move drag bar to include minimum value (allow select outside of minimum?)
