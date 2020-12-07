@@ -30,12 +30,12 @@
 * `Record Tables`
   * paging? record tallies not showing if result is not paged (or sign of another bug?) (**fixed** in a04797a)
   * p-value filters
-    * drag performance poor / "sticky"
-    * difficult/impossible to move drag bar to include minimum value (allow select outside of minimum?)
-    * x-axis label should be: -log10 p-value
-    * x-axis tick labels should be positive
-    * possibly make x-axis range dynamic (e.g., set minimum to: min obs -log10 pvalue in the table - 0.5)
-  *  "No variants meet the default p-value cutoff for genome-wide significance..." does not display when table is `defaultOpen` (see `2:234560131:G:A_rs188392327`) until the section is closed and then reopened
+    * drag performance poor / "sticky" (**fixed** in ed5b2d8)
+    * difficult/impossible to move drag bar to include minimum value (allow select outside of minimum?) (**fixed** in ed5b2d8)
+    * x-axis label should be: -log10 p-value (**fixed** in ed5b2d8)
+    * x-axis tick labels should be positive (**fixed** in ed5b2d8)
+    * possibly make x-axis range dynamic (e.g., set minimum to: min obs -log10 pvalue in the table - 0.5) (**fixed** in ed5b2d8)
+  *  "No variants meet the default p-value cutoff for genome-wide significance..." does not display when table is `defaultOpen` (see `2:234560131:G:A_rs188392327`) until the section is closed and then reopened (**fixed** in ed5b2d8)
      * also this variant is a good example for the "difficult/impossible to move drag bar to include minimum value" bug reported above
   * "No variants meet the default p-value cutoff for genome-wide significance..." when you filter on text phrase that is not matched; not sure if that is the behavior we want; should discuss
   * inline bar-charts (e.g., allele frequencies) -- switch the colors, making the lighter one the values -- (**fixed** in initial branch integration)
