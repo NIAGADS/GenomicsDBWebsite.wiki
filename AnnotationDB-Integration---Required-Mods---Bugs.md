@@ -7,6 +7,7 @@
   * updated to add/remove `VariantRecordAttributes`
   * clean up still needed for this and other record attributes (probably should wait until other record types are fixed)
   * in particular for variants: `transcript_consequence_summary` attribute needs to be removed but has references in other components (`VariantTranscriptConsequencesSummary`) that are no longer necessary
+  * updated `GeneRecordAttributes`
 
 * `RecordUI.tsx`
    * commented out check on `is_annotated` to produce different record heading
@@ -19,6 +20,10 @@
 * `VariantRecordHeading.tsx`  -- probably no additional mods needed at this time
   * removed references to removed attributes
   * refactored layout, especially `ADSPQCDisplay` component
+
+* `GeneRecordHeading.tsx` 
+  * updated attribute names for genetic evidence for ad flags
+  * commented out embeded igv browser
 
 ***
 
