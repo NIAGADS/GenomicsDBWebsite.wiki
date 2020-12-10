@@ -7,15 +7,18 @@
   * updated to add/remove `VariantRecordAttributes`
   * clean up still needed for this and other record attributes (probably should wait until other record types are fixed)
   * in particular for variants: `transcript_consequence_summary` attribute needs to be removed but has references in other components (`VariantTranscriptConsequencesSummary`) that are no longer necessary
+    - **I removed `VariantTranscriptConsequencesSummary` component in c7ae697? -CK**
   * updated `GeneRecordAttributes`
 
 * `RecordUI.tsx`
    * commented out check on `is_annotated` to produce different record heading
-   * this check is no longer necessary
+   * this check is no longer necessary 
+   * **I removed this wrapper in c7ae697 -CK**
 
 * `RecordMainCategorySection.tsx`
   * commented out reference to `VariantTranscriptConsequencesSummary`; should be removed
   * also related lines 208-215
+  * **I removed reference in c7ae697 -CK**
 
 * `VariantRecordHeading.tsx`  -- probably no additional mods needed at this time
   * removed references to removed attributes
