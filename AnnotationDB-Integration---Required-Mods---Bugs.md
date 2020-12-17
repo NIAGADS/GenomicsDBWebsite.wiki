@@ -25,7 +25,7 @@
   * e.g., `cadd_phred_score` -- currently set to `record-internal` in `individuals.txt` to allow page load; will need to alter that to `record` to debug
 
 * `Record Tables`
-  * "No variants meet the default p-value cutoff for genome-wide significance..." when you filter on text phrase that is not matched; not sure if that is the behavior we want; should discuss
+  * "No variants meet the default p-value cutoff for genome-wide significance..." when you filter on text phrase that is not matched; not sure if that is the behavior we want; should discuss (**fixed** in 15f82d4)
   * inline bar-charts (e.g., allele frequencies) -- switch the colors, making the lighter one the values -- (**fixed** in initial branch integration)
 
 * `Motif Consequences` table rendering error
