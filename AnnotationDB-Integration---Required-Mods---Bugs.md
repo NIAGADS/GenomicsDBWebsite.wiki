@@ -41,6 +41,7 @@
 >     `in div (created by Tbody)
 
      * problem may be related to `motif_score_change`; uncertain
+     **UPDATE:** it seems to be a problem with the attribute type, which right now is set to `numeric` but, judging by the payload, should be `json_icon` -CK
 
 * `Transcript Consequences` table on Variant Page
   * Coding? check is not showing (this is probably an issue in the query)
